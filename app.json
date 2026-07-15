@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "IRL Streaming App",
+    "slug": "irl-streaming-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lil15.irlstreaming"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0b1022"
+      },
+      "package": "com.lil15.irlstreaming"
+    }
+  }
+}
